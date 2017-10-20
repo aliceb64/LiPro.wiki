@@ -4,7 +4,7 @@
 
 </center>
 
-# Table of Contents
+# Sommaire
 1. [Présentation de GIT](#git)
 2. [Lexique](#lexique)
 3. [GIT en ligne de commandes](#command-line)
@@ -85,7 +85,7 @@ $ git push
 
 > :warning: Cette commande envoie seulement les changements que vous avez effectué sur la branche courante. (Vérifiez bien sur quelle branche vous vous trouvez avant de la lancer !)
 
-### Seconde étape : Préparer une merge request
+### Seconde étape : Préparer une merge/pull request
 
 Après un travail acharné, nous considérons que notre features est parfaite. Ainsi, nous voulons la réintégrer avec le projet principal. Nous avons beaucoup travailer et du temps est passé entre notre début de travail et le moment actuel. Nous allons donc récupérer les changements fait sur le dépôt dans un premier temps :
 
@@ -127,9 +127,9 @@ pick a5f4a0d Travail 3
 Ce fichier liste tout vos commits. Pour tous les fusionner en un seul, il faut le modifier comme suit :
 
 ```
-pick f7f3f6d changed my name a bit
-s 310154e updated README formatting and added blame
-s a5f4a0d added cat-file
+pick f7f3f6d Travail 1
+s 310154e Travail 2
+s a5f4a0d Travail 3
 
 # Rebase 710f0f8..a5f4a0d onto 710f0f8
 #
@@ -143,7 +143,13 @@ s a5f4a0d added cat-file
 #
 ```
 
-En validant vos changements, vous aurez un autre fichier résumant tous vos commits. Vous pouvez le modifier en précisant le travail que vous avez effectuer. :warning: Il est déconseillé de laisser le fichier de base et de le modifier pour n'avoir plus qu'un message résumant tout votre travail. (ou le nom/numéro de votre ticket).
+En validant vos changements, vous aurez un autre fichier résumant tous vos commits. Vous pouvez le modifier en précisant le travail que vous avez effectuer. :warning: `Il est déconseillé de laisser le fichier de base. Modifiez le pour n'avoir plus qu'un message résumant tout votre travail. (ou le nom/numéro de votre ticket).`
+
+Maintenant, il ne vous reste plus qu'à créer votre merge/pull request ! Voici comment faire : 
+* [Creating a pull request on github (anglais)](https://help.github.com/articles/creating-a-pull-request/).
+* [How to create a merge request on gitlab (anglais)](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html).
+
+> :warning: Évitez à tout prix de lancer la commande `git merge` si vous n'êtes pas absolument sûr de ce que vous faites ! 
 
 ## SourceTree
 
