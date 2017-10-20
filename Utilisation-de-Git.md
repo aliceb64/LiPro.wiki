@@ -8,6 +8,8 @@
 1. [Présentation de GIT](#git)
 2. [Lexique](#lexique)
 3. [GIT en ligne de commandes](#command-line)
+   1. [Première étape : travailler en local et mettre à jour le dépôt distant](#premi%C3%A8re-%C3%A9tape--travailler-en-local-et-mettre-%C3%A0-jour-le-d%C3%A9p%C3%B4t-distant)
+   2. [Seconde étape : Préparer une merge/pull request](#seconde-%C3%A9tape--pr%C3%A9parer-une-mergepull-request)
 4. [Utilisation de SourceTree](#sourcetree)
 5. [Utilisation de GitKraken](#gitkraken)
 
